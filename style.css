@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container, .container1{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    place-items: center;
+    background-color: #DDDDDD;
+}
+.leftside{
+    width: 40vw;
+    height: 80vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+}
+.leftside h1{
+    font: 4em sans-serif;
+    font-weight: 600;
+}
+.leftside input{
+    width: 30vw;
+    height: 7vh;
+    border: 1px solid transparent;
+    background-color: #EFEFEF;
+    border-radius: 10px;
+}
+.leftside form input::placeholder{
+    padding: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.leftside button{
+     width: 30vw;
+    height: 7vh;
+    background-color: #059669;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.5rem;
+
+}
+.leftside p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 400;
+
+}
+.icons{
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+
+}
+.icons .i1{
+    font-size: 30px;
+    width: 40px;
+    height: 40px;
+    padding: 5.5px;
+    color: white;
+    background-color: #3A5897;
+    border-radius: 50px;
+
+}
+.icons .i2{
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+    padding: 7px;
+    color: white;
+    background-color: #D95139;
+    border-radius: 50px;
+
+}
+.icons .i3{
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+    padding: 7px;
+    color: white;
+    background-color: #1678AE;
+    border-radius: 50px;
+
+}
+
+
+
+/* Right Side Starts here  */
+
+.rightside{
+    width: 40vw;
+    height: 80vh;
+    background-color: #0CA071;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+    color: white;
+
+}
+.rightside p{
+    width: 30vw;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.rightside button{
+    background-color: #10B981;
+    font-size: 20px;
+    padding: 20px 40px ;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.rightside button a{
+    text-decoration: none;
+    color: white;
+}
+  
+/* Signup.html starts here  */
+
+.leftside1{
+    width: 40vw;
+    height: 80vh;
+    background-color: #387EF5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+    color: white;
+}
+.leftside1 p{
+    width: 30vw;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.leftside1 button{
+    background-color:#2564EC;
+    font-size: 20px;
+    padding: 20px 40px ;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.leftside1 button a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Right Side starts here  */
+.rightside1{
+    width: 40vw;
+    height: 80vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+}
+.rightside1 h1{
+    font: 4em sans-serif;
+    font-weight: 600;
+}
+.rightside1 input{
+    width: 30vw;
+    height: 7vh;
+    border: 1px solid transparent;
+    background-color: #EFEFEF;
+    border-radius: 10px;
+}
+.rightside1 form input::placeholder{
+    padding: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.rightside1 button{
+     width: 30vw;
+    height: 7vh;
+    background-color: #2564EC;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.5rem;
+
+}
+.rightside1 p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 400;
+
+}
+.icons{
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 1024px) {
+  .leftside, .rightside,
+  .leftside1, .rightside1 {
+    width: 45vw;
+    height: 80vh;
+  }
+
+  .leftside input, .rightside1 input,
+  .leftside button, .rightside1 button {
+    width: 35vw;
+  }
+
+  .rightside p, .leftside1 p {
+    width: 35vw;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container, .container1 {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .leftside, .rightside,
+  .leftside1, .rightside1 {
+    width: 90vw;
+    height: auto;
+    border-radius: 15px;
+    padding: 20px 0;
+  }
+
+  .leftside input, .rightside1 input,
+  .leftside button, .rightside1 button {
+    width: 80vw;
+    height: 6vh;
+    font-size: 1rem;
+  }
+
+  .leftside h1, .rightside1 h1 {
+    font-size: 2em;
+  }
+
+  .rightside p, .leftside1 p {
+    width: 80vw;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .leftside h1, .rightside1 h1 {
+    font-size: 1.8em;
+  }
+
+  .leftside input, .rightside1 input,
+  .leftside button, .rightside1 button {
+    width: 85vw;
+    font-size: 0.9rem;
+  }
+
+  .rightside p, .leftside1 p {
+    width: 85vw;
+    font-size: 18px;
+  }
+
+  .icons {
+    gap: 10px;
+  }
+
+  .icons .i1, .icons .i2, .icons .i3 {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+}
